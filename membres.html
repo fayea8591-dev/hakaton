@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestion des membres | ADESQ</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="membres.js" defer></script>
+</head>
+<body>
+
+    <!-- MENU DE NAVIGATION -->
+    <nav class="navigation">
+        <div class="conteneur navigation-interieur">
+
+            <a href="index.html" class="logo">ADES<span class="logo-q">Q</span></a>
+
+            <div class="liens-navigation">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#apropos">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="inscription.html">Inscription</a>
+                <a href="membres.html" class="actif">Membres</a>
+                <a href="dashboard.html">Tableau de bord</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- EN-TÊTE DE LA PAGE -->
+    <header class="entete-page">
+        <div class="conteneur">
+            <h1>Gestion des membres</h1>
+            <p>Consultez et gérez les membres de notre association.</p>
+        </div>
+    </header>
+
+    <main class="conteneur">
+
+        <!-- STATISTIQUE -->
+        <section class="section">
+            <div class="grille">
+
+                <article class="carte statistique">
+                    <p>Total des membres</p>
+                    <h2 id="total-membres">0</h2>
+                </article>
+
+                <article class="carte statistique">
+                    <p>Membres majeurs</p>
+                    <h2 id="membres-majeurs">0</h2>
+                </article>
+
+                <article class="carte statistique">
+                    <p>Membres mineurs</p>
+                    <h2 id="membres-mineurs">0</h2>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- LISTE DES MEMBRES -->
+        <section class="carte">
+
+            <h2>Liste des membres inscrits</h2>
+
+            <p>
+                Les membres affichés ici proviennent des inscriptions
+                enregistrées dans le navigateur.
+            </p>
+
+            <div class="groupe-champ">
+                <label for="recherche">Rechercher un membre</label>
+
+                <input
+                    type="search"
+                    id="recherche"
+                    placeholder="Saisir un prénom ou un nom...">
+            </div>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Prénom</th>
+                            <th>Nom</th>
+                            <th>Âge</th>
+                            <th>Téléphone</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="liste-membres"></tbody>
+                </table>
+            </div>
+
+            <p id="aucun-membre" hidden>
+                Aucun membre ne correspond à votre recherche.
+            </p>
+
+            <p style="margin-top: 20px;">
+                <a href="inscription.html" class="bouton">
+                    + Inscrire un membre
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <div class="conteneur">
+            <p><strong>ADESQ — Ande Defar Sunu Quartier</strong></p>
+            <p>Ensemble pour un quartier propre et solidaire.</p>
+            <p>&copy; 2026 ADESQ. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

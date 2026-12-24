@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages reçus | ADESQ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="messages.js" defer></script>
+</head>
+<body>
+
+    <nav class="navigation">
+        <div class="conteneur navigation-interieur">
+           <a href="index.html" class="logo">ADES<span class="logo-q">Q</span></a>
+
+            <div class="liens-navigation">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#apropos">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="inscription.html">Nous rejoindre</a>
+                <a href="membres.html">Membres</a>
+                <a href="dashboard.html">Tableau de bord</a>
+                <a href="contact.html">Contact</a>
+                <a href="messages.html">Messages</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="conteneur section">
+
+        <header class="entete-page">
+            <h1>Messages reçus</h1>
+            <p>
+                Consultez les messages envoyés depuis le formulaire
+                de contact de démonstration.
+            </p>
+        </header>
+
+        <section class="grille">
+            <article class="carte statistique">
+                <div class="icone-carte">✉️</div>
+                <h3>Total des messages</h3>
+                <p id="total-messages">0</p>
+            </article>
+
+            <article class="carte statistique">
+                <div class="icone-carte">📅</div>
+                <h3>Messages aujourd'hui</h3>
+                <p id="messages-aujourd-hui">0</p>
+            </article>
+        </section>
+
+        <section class="section">
+            <div class="carte">
+                <h2>Rechercher un message</h2>
+
+                <div class="groupe-champ">
+                    <label for="recherche-message">
+                        Nom, e-mail, sujet ou contenu
+                    </label>
+                    <input
+                        type="search"
+                        id="recherche-message"
+                        placeholder="Saisir un mot-clé..."
+                    >
+                </div>
+
+                <p id="message-information" role="status"></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-titre">
+                <h2>Liste des messages</h2>
+            </div>
+
+            <div id="liste-messages" class="grille"></div>
+
+            <div id="aucun-message" class="carte" hidden>
+                <h3>Aucun message trouvé</h3>
+                <p>
+                    Les messages envoyés depuis le formulaire de contact
+                    apparaîtront ici.
+                </p>
+            </div>
+        </section>
+
+        <p>
+            <a href="contact.html" class="bouton">
+                Ouvrir le formulaire de contact
+            </a>
+        </p>
+
+    </main>
+
+    <footer>
+        <div class="conteneur">
+            <p>© 2026 ADESQ — Ande Defar Sunu Quartier</p>
+            <p>Ensemble pour un quartier propre et agréable.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord | ADESQ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dashboard.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation principale -->
+    <nav class="navigation">
+        <div class="conteneur navigation-interieur">
+            <a href="index.html" class="logo">ADES<span class="logo-q">Q</span></a>
+
+            <div class="liens-navigation">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#apropos">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="inscription.html">Inscription</a>
+                <a href="membres.html">Membres</a>
+                <a href="dashboard.html">Tableau de bord</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="conteneur section">
+
+        <!-- En-tête -->
+        <header class="entete-page">
+            <h1>Tableau de bord</h1>
+            <p>
+                Bienvenue dans l'espace de suivi de l'association
+                Ande Defar Sunu Quartier.
+            </p>
+        </header>
+
+        <!-- Statistiques des membres -->
+        <section class="section">
+            <div class="section-titre">
+                <h2>Nos membres</h2>
+                <p>Un aperçu des personnes inscrites à l'association.</p>
+            </div>
+
+            <div class="grille">
+                <article class="carte statistique">
+                    <div class="icone-carte">👥</div>
+                    <h3>Total des membres</h3>
+                    <p id="dashboard-total-membres">0</p>
+                    <a href="membres.html">Voir les membres</a>
+                </article>
+
+                <article class="carte statistique">
+                    <div class="icone-carte">🧑</div>
+                    <h3>Membres majeurs</h3>
+                    <p id="dashboard-majeurs">0</p>
+                </article>
+
+                <article class="carte statistique">
+                    <div class="icone-carte">🧒</div>
+                    <h3>Membres mineurs</h3>
+                    <p id="dashboard-mineurs">0</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Statistiques des activités -->
+        <section class="section">
+            <div class="section-titre">
+                <h2>Nos activités</h2>
+                <p>Suivez l'évolution des activités de l'association.</p>
+            </div>
+
+            <div class="grille">
+                <article class="carte statistique">
+                    <div class="icone-carte">📋</div>
+                    <h3>Total des activités</h3>
+                    <p id="dashboard-total-activites">0</p>
+                    <a href="activites.html">Gérer les activités</a>
+                </article>
+
+                <article class="carte statistique">
+                    <div class="icone-carte">📅</div>
+                    <h3>Activités prévues</h3>
+                    <p id="dashboard-prevues">0</p>
+                </article>
+
+                <article class="carte statistique">
+                    <div class="icone-carte">🔄</div>
+                    <h3>Activités en cours</h3>
+                    <p id="dashboard-en-cours">0</p>
+                </article>
+
+                <article class="carte statistique">
+                    <div class="icone-carte">✅</div>
+                    <h3>Activités terminées</h3>
+                    <p id="dashboard-terminees">0</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Prochaines activités -->
+        <section class="section">
+            <div class="section-titre">
+                <h2>Prochaines activités</h2>
+                <p>Les activités prévues à venir.</p>
+            </div>
+
+            <div id="dashboard-prochaines-activites" class="grille"></div>
+
+            <div id="dashboard-aucune-activite" class="carte" hidden>
+                <h3>Aucune activité à venir</h3>
+                <p>
+                    Ajoutez une activité avec le statut « Prévue »
+                    dans la page Activités.
+                </p>
+            </div>
+        </section>
+
+        <!-- Message d'information -->
+        <p id="dashboard-message" role="status"></p>
+
+        <div class="section">
+            <a href="inscription.html" class="bouton">Inscrire un membre</a>
+            <a href="activites.html" class="bouton bouton-secondaire">
+                Ajouter une activité
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="conteneur">
+            <p>© 2026 ADESQ — Ande Defar Sunu Quartier</p>
+            <p>Ensemble pour un quartier propre et agréable.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

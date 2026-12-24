@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inscription | ADESQ</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="inscription.js" defer></script>
+</head>
+<body>
+
+    <!-- MENU DE NAVIGATION -->
+    <nav class="navigation">
+        <div class="conteneur navigation-interieur">
+
+            <a href="index.html" class="logo">ADES<span>Q</span></a>
+
+            <div class="liens-navigation">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#apropos">À propos</a>
+                <a href="activites.html">Activités</a>
+                
+                <a href="contact.html">Contact</a>
+                <a href="membres.html">Membres</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- TITRE DE LA PAGE -->
+    <header class="entete-page">
+        <div class="conteneur">
+            <h1>Rejoindre ADESQ</h1>
+            <p>
+                Ensemble, engageons-nous pour un quartier plus propre.
+            </p>
+        </div>
+    </header>
+
+    <main class="conteneur">
+
+        <section class="carte formulaire">
+
+            <h2>Formulaire d'inscription</h2>
+
+            <p>
+                Remplissez les informations ci-dessous pour devenir
+                membre de notre association.
+            </p>
+
+            <form id="formulaire-inscription">
+
+                <div class="groupe-champ">
+                    <label for="prenom">Prénom *</label>
+                    <input
+                        type="text"
+                        id="prenom"
+                        maxlength="50"
+                        placeholder="Exemple : Amadou"
+                        required>
+                </div>
+
+                <div class="groupe-champ">
+                    <label for="nom">Nom *</label>
+                    <input
+                        type="text"
+                        id="nom"
+                        maxlength="50"
+                        placeholder="Exemple : Diop"
+                        required>
+                </div>
+
+                <div class="groupe-champ">
+                    <label for="age">Âge *</label>
+                    <input
+                        type="number"
+                        id="age"
+                        min="15"
+                        max="120"
+                        placeholder="Exemple : 20"
+                        required>
+                </div>
+
+                <div class="groupe-champ">
+                    <label for="telephone">Téléphone *</label>
+                    <input
+                        type="tel"
+                        id="telephone"
+                        placeholder="771234567"
+                        pattern="(70|75|76|77|78|33)[0-9]{7}"
+                        title="Saisissez un numéro sénégalais valide à 9 chiffres."
+                        required>
+                </div>
+
+                <div class="groupe-champ">
+                    <label for="cni">Numéro de CNI (facultatif)</label>
+                    <input
+                        type="text"
+                        id="cni"
+                        maxlength="30"
+                        placeholder="Facultatif">
+                </div>
+
+                <p>
+                    Les champs marqués d'un astérisque (*) sont obligatoires.
+                </p>
+
+                <button type="submit" class="bouton">
+                    Confirmer mon inscription
+                </button>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <div class="conteneur">
+            <p><strong>ADESQ — Ande Defar Sunu Quartier</strong></p>
+            <p>Ensemble pour un quartier propre et solidaire.</p>
+            <p>&copy; 2026 ADESQ. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

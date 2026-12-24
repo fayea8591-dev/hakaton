@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activités | ADESQ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="activites.js" defer></script>
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <nav class="navigation">
+        <div class="conteneur navigation-interieur">
+            <a href="index.html" class="logo">ADES<span class="logo-q">Q</span></a>
+
+            <div class="liens-navigation">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#apropos">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="inscription.html">Inscription</a>
+                <a href="membres.html">Membres</a>
+                <a href="dashboard.html">Tableau de bord</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="conteneur section">
+
+        <!-- Présentation de la page -->
+        <header class="entete-page">
+            <h1>Gestion des activités</h1>
+            <p>
+                Organisons ensemble les activités de nettoyage,
+                de sensibilisation et d'amélioration de notre quartier.
+            </p>
+        </header>
+
+        <!-- Statistiques -->
+        <section class="grille">
+            <article class="carte statistique">
+                <div class="icone-carte">📋</div>
+                <h3>Total des activités</h3>
+                <p id="total-activites">0</p>
+            </article>
+
+            <article class="carte statistique">
+                <div class="icone-carte">📅</div>
+                <h3>Activités prévues</h3>
+                <p id="activites-prevues">0</p>
+            </article>
+
+            <article class="carte statistique">
+                <div class="icone-carte">✅</div>
+                <h3>Activités terminées</h3>
+                <p id="activites-terminees">0</p>
+            </article>
+        </section>
+
+        <!-- Formulaire d'ajout -->
+        <section class="section">
+            <div class="carte">
+                <h2>Ajouter une activité</h2>
+                <p>Renseignez les informations de la prochaine activité.</p>
+
+                <form id="formulaire-activite" class="formulaire">
+
+                    <div class="groupe-champ">
+                        <label for="titre">Nom de l'activité *</label>
+                        <input
+                            type="text"
+                            id="titre"
+                            name="titre"
+                            placeholder="Ex. : Journée de Set-Setal"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="date">Date de l'activité *</label>
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            required
+                        >
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="lieu">Lieu *</label>
+                        <input
+                            type="text"
+                            id="lieu"
+                            name="lieu"
+                            placeholder="Ex. : Quartier Escale"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="statut">Statut *</label>
+                        <select id="statut" name="statut" required>
+                            <option value="Prévue">Prévue</option>
+                            <option value="En cours">En cours</option>
+                            <option value="Terminée">Terminée</option>
+                        </select>
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="description">Description *</label>
+                        <textarea
+                            id="description"
+                            name="description"
+                            rows="4"
+                            maxlength="1000"
+                            placeholder="Décrivez les objectifs de cette activité..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="bouton">
+                        Ajouter l'activité
+                    </button>
+
+                    <p id="message-formulaire" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Liste des activités -->
+        <section class="section">
+            <div class="section-titre">
+                <h2>Nos activités</h2>
+                <p>Consultez les activités enregistrées dans le navigateur.</p>
+            </div>
+
+            <div class="groupe-champ">
+                <label for="recherche-activite">Rechercher une activité</label>
+                <input
+                    type="search"
+                    id="recherche-activite"
+                    placeholder="Rechercher par nom, lieu ou statut..."
+                >
+            </div>
+
+            <p id="message-liste" role="status"></p>
+
+            <div id="liste-activites" class="grille"></div>
+
+            <div id="aucune-activite" class="carte" hidden>
+                <h3>Aucune activité trouvée</h3>
+                <p>Ajoutez une activité ou modifiez votre recherche.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="conteneur">
+            <p>© 2026 ADESQ — Ande Defar Sunu Quartier</p>
+            <p>Ensemble pour un quartier propre et agréable.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
